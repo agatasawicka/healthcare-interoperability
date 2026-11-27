@@ -1,0 +1,14 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Keep only the demonstration CSV; block any other CSV (for example, the original export)
+*.csv
+!data/als_demo.csv
